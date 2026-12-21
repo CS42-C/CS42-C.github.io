@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francisco Costa portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a data and finance analyst, listing analytics projects grouped by business area: finance and shared services, operations and logistics, compliance and legal, and commercial analytics. Visitors filter the project cards, open live apps or code, and read short case studies of work done in employment. White background, near-black type and cobalt blue accents, with screenshots of each project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f5f6f8;--ink:#111418;--mute:#555b63;--line:#e1e4e8;--brick:#1f4fd8;--soft:#fff;--tint:#eef2fd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:600}
+.btn.solid{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;color:var(--mute)}nav a:hover{color:var(--ink)}
+@media(max-width:560px){nav .wrap{gap:14px;font-size:15px}nav .gh{display:none}}
+</style>
+<nav><div class="wrap">
+<b>Francisco Costa</b>
+<a href="#work">Projects</a><a href="#atwork">At work</a><a href="#about">About</a>
+<a class="gh" href="https://github.com/CS42-C">GitHub</a>
+</div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,54px)}
+.hero p{font-size:18px;color:var(--mute);max-width:34em;margin:18px 0 26px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.stack3{position:relative;aspect-ratio:16/12}
+.stack3 img{position:absolute;width:74%;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid var(--line)}
+.stack3 img:nth-child(1){left:0;top:0}
+.stack3 img:nth-child(2){right:0;top:22%}
+.stack3 img:nth-child(3){left:12%;bottom:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:15px;color:var(--mute)}
+.facts span::before{content:"";display:inline-block;width:7px;height:7px;background:var(--brick);border-radius:50%;margin-right:8px;vertical-align:middle}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero"><div class="wrap">
+<div>
+<h1>Data that finance, operations and compliance teams can act on.</h1>
+<p>I'm a data and finance analyst in the Porto area. I build analytics products end to end, from the data model to the screen people use, and I have a Master's in Civil Law, so I care about whether a number holds up when someone challenges it.</p>
+<div class="cta"><a class="btn solid" href="#work">See the projects</a><a class="btn" href="https://www.linkedin.com/in/francscosta/">LinkedIn</a><a class="btn" href="https://github.com/CS42-C">GitHub</a></div>
+<div class="facts"><span>Power BI, SQL, Python, Power Platform</span><span>Two and a half years of compliance analytics at FORVIA GBS</span><span>Portuguese, English, Spanish</span></div>
+</div>
+<div class="stack3" aria-label="Screenshots of three live projects">
+<img src="img/lifewithin.jpg" alt="LifeWithin Lens: map of Europe with key figures for a Portuguese entity">
+<img src="img/tidereach.jpg" alt="Tidereach Action Atlas: globe of an FPSO fleet with open and overdue actions">
+<img src="img/norvane.jpg" alt="Norvane Org Atlas: globe of 44 sites with teams by status">
+</div>
+</div></header>
+
+<style>
+#work{background:var(--panel);border-block:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{font-size:clamp(30px,3.6vw,44px)}
+.head p{margin:8px 0 0;color:var(--mute);max-width:40em}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:26px}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--brick);color:#fff;border-color:var(--brick)}
+.chips small{font-weight:500;opacity:.7;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--soft);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card.big{grid-column:span 2}
+@media(max-width:760px){.card.big{grid-column:auto}}
+.shot{aspect-ratio:16/10;background:#111;display:block;position:relative;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.figure{aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:center;padding:24px 28px;background:var(--tint);color:var(--ink)}
+.figure strong{font-size:clamp(40px,5vw,64px);line-height:1;color:var(--brick)}
+.figure span{font-size:16px;margin-top:10px;max-width:24em;opacity:.9}
+.tag{position:absolute;left:12px;top:12px;background:var(--brick);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.area{font-size:14px;color:var(--brick);font-weight:600}
+.card h3{font-size:23px}
+.q{margin:0;font-size:17px}
+.card ul{margin:2px 0 0;padding-left:18px;color:var(--mute);font-size:15.5px}
+.card li{margin:3px 0}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tools span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--mute);background:var(--panel)}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-weight:600}
+.links a{min-height:44px;display:inline-flex;align-items:center;text-decoration-color:var(--brick);text-underline-offset:4px}
+.small{margin-top:40px}
+.small h3{font-size:20px;margin-bottom:12px}
+.small ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.small li{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15.5px;color:var(--mute)}
+.small li b{color:var(--ink);display:block}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+</style>
+<section class="band" id="work"><div class="wrap">
+<div class="head"><div><h2>Projects, by business area</h2><p>Every project starts from a question a manager would actually ask, and ends with an answer they can check. Open any project for pictures and details, then try the live version in your browser or read the code on GitHub.</p></div></div>
+<div class="chips" id="chips" role="group" aria-label="Filter projects by business area"></div>
+<div class="grid" id="grid"></div>
+<div class="small" id="smalls"><h3>Smaller builds</h3><ul>
+<li><b>Budget vs actuals variance dashboard</b>Four-page Power BI mock-up with a full DAX library, synthetic data generated in Python and a custom theme.</li>
+<li><b>Sticker album tracker</b>A single HTML app synced in real time across devices with Firebase.</li>
+</ul></div>
+<p class="note">All companies, people and figures in these projects are synthetic, except where a project names its public dataset.</p>
+</div></section>
+
+<style>
+#atwork .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+#atwork .intro{grid-column:1/-1}
+#atwork .intro h2{font-size:clamp(30px,3.6vw,44px)}
+#atwork .intro p{color:var(--mute);margin:10px 0 0;max-width:44em}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.job h3{font-size:24px}
+.job .when{color:var(--mute);font-size:15px;margin:6px 0 14px}
+.win{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.win strong{font-size:22px;line-height:1.15;color:var(--brick)}
+.win p{margin:0}
+@media(max-width:820px){#atwork .wrap{grid-template-columns:1fr}}
+@media(max-width:420px){.win{grid-template-columns:1fr}}
+</style>
+<section class="band" id="atwork"><div class="wrap">
+<div class="intro"><h2>At work</h2><p>Tools built inside companies, for real teams. Internal data and screenshots stay with those companies, so these are described in words only.</p></div>
+<article class="job">
+<h3>Customs and regulatory compliance, FORVIA</h3>
+<div class="when">Global Business Services, Santa Maria da Feira · Feb 2024 to Sep 2026</div>
+<div class="win"><strong>4–5 days to 30 min</strong><p>A duty calculation tool in Excel and Power Query that reads reports from 11 brokers, each with its own layout, converts them to EUR and separates duties paid from duties saved.</p></div>
+<div class="win"><strong>€10M+</strong><p>Duty recovery supported through reimbursement work and the reporting behind it.</p></div>
+<div class="win"><strong>Reporting</strong><p>The team's reporting architecture used by management: Power BI dashboards, Power Query pipelines and standardised databases, built from scratch.</p></div>
+<div class="win"><strong>Automation</strong><p>A Power Apps app that replaced manual Excel entry for clearance instructions, and Power Automate flows that replaced manual data entry and document handling across the team.</p></div>
+<div class="win"><strong>Regulation</strong><p>A sanctions screening framework for products, counterparties and routes, and impact assessments on CBAM and EUDR for management. Over 100,000 product references classified.</p></div>
+</article>
+<article class="job">
+<h3>Data analyst consultant, MB Up at SBM Offshore</h3>
+<div class="when">Placement in Porto · Sep 2026 to Dec 2026</div>
+<div class="win"><strong>Incident app</strong><p>A Power Apps canvas app that logs operational alerts raised on board FPSO units and links each one to its corrective actions, with multi-level approval, attachments and a link to the case in the case management platform.</p></div>
+<div class="win"><strong>~30 platforms</strong><p>An operational Power BI dashboard that brings action tracking from around 30 platforms into one view.</p></div>
+<div class="win"><strong>2 weeks</strong><p>Working version of an app planned for two months, built with requirements gathered directly from client stakeholders.</p></div>
+</article>
+</div></section>
+
+<style>
+#about{background:var(--tint);color:var(--ink)}
+#about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+#about h2{font-size:clamp(30px,3.6vw,44px)}
+#about p{max-width:36em;opacity:.9}
+#about .btn{border-color:var(--ink);color:var(--ink)}
+#about .btn.solid{background:var(--brick);border-color:var(--brick);color:#fff}
+#about dl{margin:0;display:grid;gap:14px;align-content:start}
+#about dt{font-size:14px;opacity:.7}#about dd{margin:2px 0 0;font-size:18px;font-weight:600}
+@media(max-width:820px){#about .wrap{grid-template-columns:1fr}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="about"><div class="wrap">
+<div>
+<h2>Looking for a data, finance or process analyst?</h2>
+<p>I'm looking for my next role in business and finance analysis, automation and reporting, ideally in shared services, operations or a regulated industry, as part of a team I can grow with. I'm based in the Porto area and open to hybrid work.</p>
+<div class="cta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn solid" href="https://www.linkedin.com/in/francscosta/">Message me on LinkedIn</a><a class="btn" href="https://github.com/CS42-C">GitHub</a></div>
+</div>
+<dl>
+<div><dt>Tools</dt><dd>Power BI and DAX, SQL, Python, DuckDB, Power Apps and Power Automate, Excel and VBA, SAP</dd></div>
+<div><dt>Education</dt><dd>Master's in Civil Law, Universidade Lusíada Norte</dd></div>
+<div><dt>Certifications</dt><dd>Lean Six Sigma White Belt (CSSC), Microsoft data analysis</dd></div>
+<div><dt>Languages</dt><dd>Portuguese, English (C2), Spanish (B1)</dd></div>
+</dl>
+</div></section>
+<style>
+.card{cursor:pointer;transition:box-shadow .15s,transform .15s}.card:hover{box-shadow:0 10px 30px rgba(17,20,24,.12);transform:translateY(-2px)}
+.card h3 .open{all:unset;cursor:pointer}.card h3 .open:focus-visible{outline:3px solid var(--brick);outline-offset:3px;border-radius:4px}
+.card .more{color:var(--brick);min-height:44px;display:inline-flex;align-items:center}.card .more::after{content:" →"}
+.count{position:absolute;right:12px;bottom:12px;background:rgba(17,20,24,.78);color:#fff;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px}
+dialog#pop{border:0;padding:0;border-radius:16px;width:min(1180px,calc(100vw - 32px));max-height:calc(100dvh - 32px);color:var(--ink);background:var(--bg);box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden}
+dialog#pop::backdrop{background:rgba(17,20,24,.62)}
+dialog#pop[open]{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+#pop .gal{background:#0e1116;display:flex;flex-direction:column;min-height:0}
+#pop .pv{position:relative;aspect-ratio:16/10;background:#0e1116}
+#pop .pv img{width:100%;height:100%;object-fit:contain}
+#pop .nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+#pop .prev{left:12px}#pop .next{right:12px}
+#pop .cap{color:#d5d9df;font-size:14px;padding:10px 16px 4px;min-height:24px}
+#pop .thumbs{display:flex;gap:8px;padding:8px 16px 16px;overflow-x:auto}
+#pop .thumbs button{flex:none;width:96px;aspect-ratio:16/10;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;cursor:pointer;background:#222;opacity:.6}
+#pop .thumbs button[aria-current=true]{border-color:#fff;opacity:1}#pop .thumbs img{width:100%;height:100%;object-fit:cover;object-position:top left}
+#pop .side{position:relative;overflow-y:auto;max-height:calc(100dvh - 32px)}
+#pop .info{padding:28px 28px 26px;display:flex;flex-direction:column;gap:10px}
+#pop .info h2{font-size:clamp(24px,2.4vw,30px);padding-right:40px}
+#pop .info p{margin:0}#pop .info .q{font-size:17.5px;font-weight:600}
+#pop .info ul{margin:2px 0;padding-left:18px;color:var(--mute);font-size:15.5px}#pop .info li{margin:4px 0}
+#pop .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#pop .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:24px;cursor:pointer;z-index:2}
+@media(max-width:860px){dialog#pop[open]{grid-template-columns:1fr;overflow-y:auto}#pop .side{max-height:none;overflow:visible}#pop .x{position:fixed;top:24px;right:24px}}
+</style>
+<dialog id="pop" aria-labelledby="popt"><div class="gal"><div class="pv"></div><div class="cap" aria-live="polite"></div><div class="thumbs"></div></div><div class="side"><button class="x" aria-label="Close">×</button><div class="info"></div></div></dialog>
+<footer><div class="wrap">© 2026 Francisco Costa</div></footer>
+
+<script>
+{
+const areas=["Finance & shared services","Operations & logistics","Compliance & legal","Commercial analytics"];
+const gh="https://github.com/CS42-C/";
+// To update a project, edit its entry here. status: e.g. "Being rebuilt" shows a tag on the card.
+/* HOW TO ADD A PROJECT
+   1. Put 3 or 4 screenshots in img/p/ (1280x800 JPG works best).
+   2. Copy one entry below and fill it in:
+      t: title · a: area (0 Finance & shared services, 1 Operations & logistics, 2 Compliance & legal, 3 Commercial analytics)
+      big: 1 makes the card double width · img: card picture (or fig:["big number","what it means"] instead)
+      live: link to the playable version (leave out if none) · code: link to the repo
+      q: the question it answers · d: two or three sentences for the pop-up · p: three highlights · s: tools
+      g: pop-up pictures as [file, caption] · status: optional tag such as "Being rebuilt"
+   3. Save, commit and push: the site updates in a minute or two. */
+const projects=[
+{t:"LifeWithin Lens",a:0,big:1,img:"img/lifewithin.jpg",live:"https://cs42-c.github.io/lifewithin-lens/",code:gh+"lifewithin-lens",
+q:"What does each team in a shared services and logistics operation do, how well, at what cost, and what does that do to the results?",
+d:"An analytics product for one Portuguese entity, built from the general ledger up. Every page ties back to reconciled numbers, so a manager can go from the P&L to the team behind a cost and the people in that team.",
+p:["A Portuguese entity with a 400-person services centre in Maia and a logistics platform in Matosinhos, over two fiscal years","General ledger reconciled to every subledger, budgets to FY2027 and eleven monthly forecasts, guarded by 60 integrity checks","Finance pages for P&L, outlook, working capital and cost to serve, plus 69 team dossiers"],
+s:["Python","DuckDB","SQL","Jupyter","D3"],
+g:[["img/p/life-1.jpg","Finance outlook: budget, forecast and actuals to FY2027"],["img/p/life-2.jpg","Team dossier: what a team does, how well and at what cost"],["img/p/life-3.jpg","Floor plan of the Maia services centre, team by team"],["img/p/life-4.jpg","Year in review"]]},
+{t:"Varo Group: one P2P change, ten departments",a:0,img:"img/p/varo-1.jpg",code:gh+"Varo-Group",
+q:"What happens across a GBS when a vendor master change makes invoices arrive before the goods?",
+d:"A case study you can play. A routine vendor master update makes invoices arrive before the goods, and the problem spreads through ten departments of a shared services centre. You step through 24 months of detection, containment, root cause and control, and can change eight decisions to see the cost move.",
+p:["Grounded in the public BPI Challenge 2019 event log: 1.6 million real purchasing events","A 24-month simulation through detection, containment, root cause and control (DMAIC)","Eight decision points you can switch to see every department, KPI and cost recalculate"],
+s:["Python","pandas","JavaScript","Lean Six Sigma"],
+g:[["img/p/varo-1.jpg","The headline: €1.15M cost of poor quality over 24 months"],["img/p/varo-2.jpg","Month 8: the building shows which departments are hit"],["img/p/varo-3.jpg","Eight decisions, two with a cheaper option in hindsight"]]},
+{t:"Norvane Org Atlas",a:1,big:1,img:"img/norvane.jpg",live:"https://cs42-c.github.io/norvane-org-atlas/",code:gh+"norvane-org-atlas",
+q:"Does each team have the capacity to deliver its targets?",
+d:"A fictional manufacturer explored from a globe down to a single desk. Every team is scored against its targets from one KPI dictionary, so you can see which sites, floors and teams are off track and why.",
+p:["A fictional manufacturer with 44 sites, 469 teams and about 22,000 people, from a globe down to each desk","One KPI dictionary of 132 KPIs as the source of truth, with team targets set through a validated Excel workbook","Six deep dives, such as why accounts payable first-pass match fell and why DSO rose ten days"],
+s:["Python","DuckDB","SQL","D3","GitHub Actions"],
+g:[["img/p/norvane-1.jpg","Globe: 44 sites and teams by status"],["img/p/norvane-2.jpg","A site: floors, rooms and teams off target"],["img/p/norvane-3.jpg","A team room: desks, people and process KPIs"]]},
+{t:"Tidereach Action Atlas",a:1,img:"img/tidereach.jpg",live:"https://cs42-c.github.io/TideReach-Action-Atlas/",code:gh+"TideReach-Action-Atlas",
+q:"Which incidents, flash alerts and actions are open across an offshore fleet, and where?",
+d:"A rebuilt version of an action tracker for an offshore fleet. Incidents, flash alerts and corrective actions are explored from a 3D globe down to a single piece of equipment, with the investigation rules enforced in the data.",
+p:["14 FPSOs in three basins, explored from a 3D globe down to a single piece of equipment","Investigation levels set by actual and potential severity, with the process rules enforced in the database","1,054 incidents and 4,812 actions, with analytics on backlog and closure times"],
+s:["Python","SQLite","SQL","three.js"],
+g:[["img/p/tide-1.jpg","Atlas: the fleet on a globe with open and overdue actions"],["img/p/tide-2.jpg","Incidents: classification matrix and investigation performance"],["img/p/tide-3.jpg","Analytics: actions created and closed, backlog and closure times"]]},
+{t:"Customs and freight dashboard",a:1,img:"img/p/customs-1.jpg",live:"https://cs42-c.github.io/Customs-Data-Analysis-Project/",code:gh+"Customs-Data-Analysis-Project",
+q:"Where are we saving duty, and where are clearances running late?",
+d:"A Power BI and Excel report rebuilt as a web dashboard anyone can open. It follows 1,200 shipments through clearance: where duty is paid or saved, which regimes and HS codes drive it, and which ports and carriers miss the SLA.",
+p:["1,200 shipments worth €152.5M across European trade lanes","Duty paid against duty saved by relief regime and HS code","Clearance times against SLA by carrier, port and direction, with an adjustable SLA"],
+s:["Power BI","DAX","Power Query","Excel","D3"],
+g:[["img/p/customs-1.jpg","Overview: shipments, clearance times and destination ports"],["img/p/customs-2.jpg","Shipments: clearance against SLA by port and carrier"],["img/p/customs-3.jpg","Duty and regimes: what was paid and what was saved"],["img/p/customs-4.jpg","HS codes: duty payable by category and code"]]},
+{t:"Customs Workbench",a:1,big:1,img:"img/p/wb-1.jpg",live:"https://cs42-c.github.io/Customs-Workbench/",code:gh+"Customs-Workbench",
+q:"Can one small tool replace the files, macros and reports a customs team runs on?",
+d:"A rebuild of four tools I made for a customs team, redesigned and extended as one web app. Broker files are checked against the tariff, clearance instructions are built from internal references and a materials master, every HS code is screened for sanctions, and part classification runs through one queue.",
+p:["Duty desk: reads each broker's monthly file, checks declared duty against the tariff and flags overpaid and underpaid lines","Clearance instructions by import or export flow, with parties and the materials master as registers that take bulk uploads","Sanctions screening with a review queue, and HS classification fed by plant requests and a CAD prototype"],
+s:["JavaScript","SheetJS","Customs","Trade compliance"],
+g:[["img/p/wb-1.jpg","Duty desk: monthly report by broker with discrepancies"],["img/p/wb-2.jpg","Clearance instruction: parties, lines by internal reference, value by HS code"],["img/p/wb-3.jpg","Sanctions review: hits held until someone records a decision"],["img/p/wb-4.jpg","CAD assistant: headings suggested from a STEP file, with the evidence"]]},
+{t:"Part classification request (plant form)",a:1,img:"img/p/plant-1.jpg",live:"https://cs42-c.github.io/Part-Classification-Request/",code:gh+"Part-Classification-Request",
+q:"How do you get a correct customs code from people who have never heard of one?",
+d:"The plant-facing side of the Customs Workbench. Plant staff describe a part in their own words, answer a few guided questions with an \"I'm not sure\" way out, attach photos or drawings, and follow the request until customs replies.",
+p:["Four short steps, saved as you go, with no customs vocabulary","Guided questions that adapt to each answer and build a shortlist only customs sees","My requests: received, needs your answer, or classified with the final code"],
+s:["JavaScript","UX writing","Customs"],
+g:[["img/p/plant-1.jpg","Describing the part, with photos and drawings"],["img/p/plant-2.jpg","Guided questions, one at a time"],["img/p/plant-3.jpg","Customs asks for details; the plant replies"],["img/p/plant-4.jpg","Classified: the final code and customs' note"]]},
+{t:"Contract Governance Intelligence Suite",a:2,img:"img/p/cg-1.jpg",live:"https://cs42-c.github.io/Contract-Governance-Intelligence-Suite/",code:gh+"Contract-Governance-Intelligence-Suite",
+q:"Which contract obligations, renewals and clause deviations need action now?",
+d:"A Power BI contract governance suite rebuilt as a web dashboard. It brings obligations, the renewal pipeline, clause deviations and supplier coverage into one view, so legal and procurement see what needs action first.",
+p:["Obligations, supplier coverage, clause deviations and the renewal pipeline in one model","Finding: €46M in contract value already past its notice deadline, and no supplier coverage at all in Spain","Star schema with 4 fact and 7 dimension tables and 60+ DAX measures"],
+s:["Power BI","DAX","Python","D3"],
+g:[["img/p/cg-1.jpg","Obligations: what is overdue, at risk and due"],["img/p/cg-2.jpg","Renewals: contracts by notice deadline"],["img/p/cg-3.jpg","Clause deviations and who approved them"],["img/p/cg-4.jpg","Supplier coverage by country"]]},
+{t:"Contract Risk Engine",a:2,img:"img/cre.jpg",live:"https://cs42-c.github.io/Contract-Risk-Engine/",code:gh+"Contract-Risk-Engine",
+q:"Where is the risk hiding in this contract?",
+d:"Paste a commercial contract and get a clause-by-clause risk report in seconds. It's rules-based, so every flag can be traced to the wording that triggered it, and it's built to take an LLM layer later.",
+p:["Paste a commercial contract and get a clause-by-clause risk report in about two seconds","Detects eight clause types, from liability caps and auto-renewal to IP ownership","Rules-based, built to take an LLM layer later; one HTML file, no dependencies"],
+s:["JavaScript","Legal analysis"],
+g:[["img/p/cre-1.jpg","Paste a contract"],["img/p/cre-2.jpg","Clause-by-clause findings with severity and the wording behind them"]]},
+{t:"GDPR and data protection dashboard",a:2,img:"img/p/gdpr-1.jpg",live:"https://cs42-c.github.io/GDPR-Data-Analysis/",code:gh+"GDPR-Data-Analysis",
+q:"Where is the organisation falling short of its GDPR obligations?",
+d:"A Power BI compliance report rebuilt as a web dashboard. Six domains, each mapped to a GDPR article, show where the organisation meets its obligations and where it doesn't, from breach notification to subject rights.",
+p:["Six domains, each mapped to a GDPR article, from breach notification to DPIAs","Finding: low-severity breaches met the 72-hour deadline 16% of the time, against 91% for high severity","SQLite database behind the original Power BI report"],
+s:["Power BI","SQL","Python","D3"],
+g:[["img/p/gdpr-1.jpg","Overview: status of each compliance domain"],["img/p/gdpr-2.jpg","Breaches against the 72-hour deadline (Art. 33)"],["img/p/gdpr-3.jpg","Fines and regulatory actions (Art. 83)"],["img/p/gdpr-4.jpg","Subject rights requests (Art. 12)"]]},
+{t:"Superstore sales analysis",a:3,img:"img/p/ss-1.jpg",live:"https://cs42-c.github.io/Superstore_Sales_Analysis/",code:gh+"Superstore_Sales_Analysis",
+q:"Where are we losing money, and why?",
+d:"Four years of retail orders analysed with SQL and Python, rebuilt as a web dashboard. It finds where revenue turns into losses (discounts above 20%, three sub-categories, one region) and computes each finding live from the data.",
+p:["9,988 order lines from a public retail dataset over four years","SQL views that answer one question each, such as margin by discount band","Finding: margin falls to −37% on orders discounted above 20%, against +29.5% with no discount"],
+s:["MySQL","Python","Power BI","D3"],
+g:[["img/p/ss-1.jpg","General: sales, profit and margin by sub-category"],["img/p/ss-2.jpg","Diagnostic: discount bands and the profit quadrant"],["img/p/ss-3.jpg","Findings and recommendations, computed from the data"],["img/p/ss-4.jpg","Explore every order"]]},
+{t:"Social media and content analytics",a:3,img:"img/p/sm-1.jpg",live:"https://cs42-c.github.io/Social-Media-Analytics-Project/",code:gh+"Social-Media-Analytics-Project",
+q:"Which content, campaigns and customers are worth the spend?",
+d:"A Python, SQL and machine learning pipeline whose eight-page Power BI report is rebuilt as a web dashboard. It covers content, campaigns, customers and churn, including risk scores from a Random Forest model.",
+p:["Python pipeline into SQLite, SQL analysis across five domains and an eight-page report","A Random Forest churn model feeding risk scores straight into the report","Campaign return on ad spend by platform and objective"],
+s:["Python","scikit-learn","SQL","Power BI","D3"],
+g:[["img/p/sm-1.jpg","Overview: engagement, revenue and churn risk"],["img/p/sm-2.jpg","Campaigns: return on ad spend by platform and objective"],["img/p/sm-3.jpg","Geography: revenue by country"],["img/p/sm-4.jpg","Retention: churn risk by segment and the customers to act on"]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const slug=p=>p.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const card=p=>{
+const k=projects.indexOf(p);
+const top=p.img?`<div class="shot"><img src="${p.img}" alt="" loading="lazy">${p.status?`<span class="tag">${esc(p.status)}</span>`:""}${p.g?`<span class="count">${p.g.length} pictures</span>`:""}</div>`
+:`<div class="figure" style="position:relative"><strong>${esc(p.fig[0])}</strong><span>${esc(p.fig[1])}</span>${p.status?`<span class="tag">${esc(p.status)}</span>`:""}</div>`;
+return `<article class="card${p.big?" big":""}">${top}<div class="body">
+<div class="area">${esc(areas[p.a])}</div><h3><button class="open" data-k="${k}" aria-haspopup="dialog">${esc(p.t)}</button></h3><p class="q">${esc(p.q)}</p>
+<div class="tools">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
+<div class="links"><span class="more">View project</span>${p.live?`<a href="${p.live}">Live version</a>`:""}<a href="${p.code}">Code</a></div>
+</div></article>`};
+const grid=document.getElementById("grid"),chips=document.getElementById("chips");
+const opts=[["All",-1],...areas.map((a,i)=>[a,i])];
+chips.innerHTML=opts.map(([n,i])=>`<button id="f${i}" data-i="${i}" aria-pressed="${i<0}">${esc(n)}<small>${i<0?projects.length:projects.filter(p=>p.a===i).length}</small></button>`).join("");
+const show=i=>{grid.innerHTML=projects.filter(p=>i<0||p.a===i).map(card).join("");for(const b of chips.children)b.setAttribute("aria-pressed",String(+b.dataset.i===i))};
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});
+show(-1);
+const dlg=document.getElementById("pop");let cur=0,pic=0;
+const paint=()=>{const p=projects[cur],g=p.g||[[p.img,""]];pic=(pic+g.length)%g.length;
+ dlg.querySelector(".pv").innerHTML=`<img src="${g[pic][0]}" alt="${esc(g[pic][1]||p.t)}">${g.length>1?`<button class="nav prev" aria-label="Previous picture">‹</button><button class="nav next" aria-label="Next picture">›</button>`:""}`;
+ dlg.querySelector(".cap").textContent=g[pic][1]?`${pic+1} of ${g.length} · ${g[pic][1]}`:"";
+ dlg.querySelector(".thumbs").innerHTML=g.length>1?g.map((x,i)=>`<button data-pic="${i}" aria-label="Picture ${i+1}: ${esc(x[1])}" aria-current="${i===pic}"><img src="${x[0]}" alt=""></button>`).join(""):""};
+const openP=k=>{cur=k;pic=0;const p=projects[k];
+ dlg.querySelector(".info").innerHTML=`<div class="area">${esc(areas[p.a])}</div><h2 id="popt">${esc(p.t)}</h2><p class="q">${esc(p.q)}</p><p>${esc(p.d||"")}</p><ul>${p.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="tools">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
+ <div class="acts">${p.live?`<a class="btn solid" href="${p.live}" target="_blank" rel="noopener">Open the live version</a>`:""}<a class="btn" href="${p.code}" target="_blank" rel="noopener">See the code on GitHub</a></div>${p.live?"":`<p class="note" style="margin-top:10px">No live version yet: the case study is in the repository.</p>`}`;
+ paint();if(!dlg.open)dlg.showModal();dlg.querySelector(".x").focus();history.replaceState(null,"","#"+slug(p))};
+const closeP=()=>{dlg.close()};
+dlg.addEventListener("close",()=>{history.replaceState(null,"",location.pathname+location.search);const b=grid.querySelector(`[data-k="${cur}"]`);if(b)b.focus()});
+grid.addEventListener("click",e=>{if(e.target.closest("a"))return;const c=e.target.closest(".card");if(c)openP(+c.querySelector(".open").dataset.k)});
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".x"))return closeP();if(e.target.closest(".prev")){pic--;paint()}if(e.target.closest(".next")){pic++;paint()}const t=e.target.closest("[data-pic]");if(t){pic=+t.dataset.pic;paint()}});
+dlg.addEventListener("keydown",e=>{if(e.target.closest(".info"))return;if(e.key==="ArrowRight"){pic++;paint()}if(e.key==="ArrowLeft"){pic--;paint()}});
+let tx=null;dlg.querySelector(".pv").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});dlg.querySelector(".pv").addEventListener("touchend",e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){pic+=d<0?1:-1;paint()}tx=null});
+const fromHash=()=>{const h=location.hash.slice(1);const k=projects.findIndex(p=>slug(p)===h);if(k>=0&&!(dlg.open&&cur===k))openP(k)};fromHash();addEventListener("hashchange",fromHash);
+addEventListener("claude:export",e=>e.detail.setRows("#grid",projects.map(p=>({Project:p.t,Area:areas[p.a],Question:p.q,Highlights:p.p.join("; "),Tools:p.s.join(", "),Live:p.live||"",Code:p.code}))));
+}
+</script>
+</body>
+</html>
