@@ -103,7 +103,7 @@ nav a{text-decoration:none;font-weight:500;color:var(--mute)}nav a:hover{color:v
 .note{font-size:14px;color:var(--mute);margin-top:22px}
 </style>
 <section class="band" id="work"><div class="wrap">
-<div class="head"><div><h2>Projects, by business area</h2><p>Every project starts from a question a manager would actually ask, and ends with an answer they can check. Open any project for pictures and details, then try the live version in your browser or read the code on GitHub.</p></div></div>
+<div class="head"><div><h2>Projects, by business area</h2><p>Each project answers a question a manager would actually ask, with numbers they can check. Open any project for pictures and details, then try the live version in your browser or read the code on GitHub.</p></div></div>
 <div class="chips" id="chips" role="group" aria-label="Filter projects by business area"></div>
 <div class="grid" id="grid"></div>
 <div class="small" id="smalls"><h3>Smaller builds</h3><ul>
@@ -151,25 +151,30 @@ nav a{text-decoration:none;font-weight:500;color:var(--mute)}nav a:hover{color:v
 #about{background:var(--tint);color:var(--ink)}
 #about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 #about h2{font-size:clamp(30px,3.6vw,44px)}
-#about p{max-width:36em;opacity:.9}
+#about p{max-width:36em;opacity:.9;margin:14px 0 0}
+#about .eyebrow{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brick);margin-bottom:10px}
 #about .btn{border-color:var(--ink);color:var(--ink)}
 #about .btn.solid{background:var(--brick);border-color:var(--brick);color:#fff}
-#about dl{margin:0;display:grid;gap:14px;align-content:start}
+#about dl{margin:0;display:grid;gap:16px;align-content:start;align-self:start;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px}
 #about dt{font-size:14px;opacity:.7}#about dd{margin:2px 0 0;font-size:18px;font-weight:600}
 @media(max-width:820px){#about .wrap{grid-template-columns:1fr}}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
 </style>
 <section class="band" id="about"><div class="wrap">
 <div>
-<h2>Looking for a data, finance or process analyst?</h2>
-<p>I'm looking for my next role in business and finance analysis, automation and reporting, ideally in shared services, operations or a regulated industry, as part of a team I can grow with. I'm based in the Porto area and open to hybrid work.</p>
-<div class="cta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn solid" href="https://www.linkedin.com/in/francscosta/">Message me on LinkedIn</a><a class="btn" href="https://github.com/CS42-C">GitHub</a></div>
+<div class="eyebrow">About me</div>
+<h2>An analyst with a lawyer's eye for evidence.</h2>
+<p>I've spent over three years in finance, operations and compliance analytics: business operations and financial analysis at Clube Desportivo Fullracing, customs and regulatory compliance at FORVIA's Global Business Services centre, and a data consulting placement at SBM Offshore.</p>
+<p>My Master's in Civil Law shapes how I work. Sometimes I start from a question a manager needs answered, sometimes from the data itself, looking for what it shows that nobody has asked about yet. Either way, I build both the data model and the screen people will use, and make sure every number can be traced back to its source when someone challenges it.</p>
+<p>I'm looking for my next role in business, finance or process analysis, automation and reporting, ideally in shared services, operations or a regulated industry, as part of a team I can grow with. I'm based in the Porto area and open to hybrid work.</p>
+<div class="cta" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn solid" href="https://www.linkedin.com/in/francscosta/">Message me on LinkedIn</a><a class="btn" href="https://github.com/CS42-C">GitHub</a></div>
 </div>
 <dl>
+<div><dt>Experience</dt><dd>3+ years · Fullracing, FORVIA GBS, SBM Offshore</dd></div>
 <div><dt>Tools</dt><dd>Power BI and DAX, SQL, Python, DuckDB, Power Apps and Power Automate, Excel and VBA, SAP</dd></div>
 <div><dt>Education</dt><dd>Master's in Civil Law, Universidade Lusíada Norte</dd></div>
-<div><dt>Certifications</dt><dd>Lean Six Sigma White Belt (CSSC), Microsoft data analysis</dd></div>
-<div><dt>Languages</dt><dd>Portuguese, English (C2), Spanish (B1)</dd></div>
+<div><dt>Certifications</dt><dd>Lean Six Sigma White Belt (CSSC), Data Analysis (Microsoft, CFI), Trade Compliance (ITC), Sustainability Due Diligence</dd></div>
+<div><dt>Languages</dt><dd>Portuguese (native), English (C2), Spanish (B1)</dd></div>
 </dl>
 </div></section>
 <style>
