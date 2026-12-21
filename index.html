@@ -31,6 +31,7 @@ h1,h2,h3{line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
 .btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<script data-goatcounter="https://franciscosta.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -333,7 +334,8 @@ const paint=()=>{const p=projects[cur],g=p.g||[[p.img,""]];pic=(pic+g.length)%g.
  dlg.querySelector(".pv").innerHTML=`<img src="${g[pic][0]}" alt="${esc(g[pic][1]||p.t)}">${g.length>1?`<button class="nav prev" aria-label="Previous picture">‹</button><button class="nav next" aria-label="Next picture">›</button>`:""}`;
  dlg.querySelector(".cap").textContent=g[pic][1]?`${pic+1} of ${g.length} · ${g[pic][1]}`:"";
  dlg.querySelector(".thumbs").innerHTML=g.length>1?g.map((x,i)=>`<button data-pic="${i}" aria-label="Picture ${i+1}: ${esc(x[1])}" aria-current="${i===pic}"><img src="${x[0]}" alt=""></button>`).join(""):""};
-const openP=k=>{cur=k;pic=0;const p=projects[k];
+const track=(path,title)=>{try{const go=()=>window.goatcounter.count({path,title,event:true});if(window.goatcounter&&window.goatcounter.count)go();else addEventListener("load",()=>{if(window.goatcounter&&window.goatcounter.count)go()},{once:true})}catch(e){}};
+const openP=k=>{cur=k;pic=0;const p=projects[k];track("project/"+slug(p),"Opened: "+p.t);
  dlg.querySelector(".info").innerHTML=`<div class="area">${esc(areas[p.a])}</div><h2 id="popt">${esc(p.t)}</h2><p class="q">${esc(p.q)}</p><p>${esc(p.d||"")}</p><ul>${p.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="tools">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div>
  <div class="acts">${p.live?`<a class="btn solid" href="${p.live}" target="_blank" rel="noopener">Open the live version</a>`:""}<a class="btn" href="${p.code}" target="_blank" rel="noopener">See the code on GitHub</a></div>${p.live?"":`<p class="note" style="margin-top:10px">No live version yet: the case study is in the repository.</p>`}`;
  paint();if(!dlg.open)dlg.showModal();dlg.querySelector(".x").focus();history.replaceState(null,"","#"+slug(p))};
@@ -344,6 +346,7 @@ dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".x"))retur
 dlg.addEventListener("keydown",e=>{if(e.target.closest(".info"))return;if(e.key==="ArrowRight"){pic++;paint()}if(e.key==="ArrowLeft"){pic--;paint()}});
 let tx=null;dlg.querySelector(".pv").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});dlg.querySelector(".pv").addEventListener("touchend",e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){pic+=d<0?1:-1;paint()}tx=null});
 const fromHash=()=>{const h=location.hash.slice(1);const k=projects.findIndex(p=>slug(p)===h);if(k>=0&&!(dlg.open&&cur===k))openP(k)};fromHash();addEventListener("hashchange",fromHash);
+document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a||a.host===location.host)return;const p=dlg.open?projects[cur]:null;const kind=p&&a.href===p.live?"live":p&&a.href===p.code?"code":"out";track(kind+"/"+(p&&kind!=="out"?slug(p):a.host+a.pathname),(kind==="live"?"Live: ":kind==="code"?"Code: ":"Link: ")+(p&&kind!=="out"?p.t:a.href))});
 addEventListener("claude:export",e=>e.detail.setRows("#grid",projects.map(p=>({Project:p.t,Area:areas[p.a],Question:p.q,Highlights:p.p.join("; "),Tools:p.s.join(", "),Live:p.live||"",Code:p.code}))));
 }
 </script>
